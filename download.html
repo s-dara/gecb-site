@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College information portal-AP</title>
+<link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,600;0,700;1,100&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+    .dcontainer {
+            max-width: 1160px;
+            margin: 0 auto;
+        }
+
+        .card-grid {
+            margin: 30px;
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+
+        .resource-card {
+            background-color: #ffffff;
+            border: 1px solid #dfe7f1;
+            border-radius: 22px;
+            padding: 26px 25px;
+            min-height: 200px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            transition: 0.3s ease;
+        }
+
+        .resource-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 22px rgba(30, 60, 100, 0.08);
+        }
+
+        /* PDF Icon */
+        .pdf-icon {
+            min-width: 48px;
+            height: 54px;
+            background-color: #fff0ec;
+            color: #f15b43;
+            border-radius: 11px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        /* Card Content */
+        .card-content {
+            flex: 1;
+        }
+
+        .category {
+            display: inline-block;
+            background-color: #edf3ff;
+            color: #1552c7;
+            font-size: 12px;
+            font-weight: 600;
+            padding: 8px 12px;
+            border-radius: 20px;
+            margin-bottom: 12px;
+        }
+
+        .card-content h2 {
+            font-size: 19px;
+            font-weight: 600;
+            color: #0b1e38;
+            margin-bottom: 16px;
+        }
+
+        .description {
+            color: #647b9a;
+            font-size: 14px;
+            line-height: 1.7;
+            margin-bottom: 18px;
+        }
+
+        .official-link {
+            color: #647b9a;
+            font-size: 14px;
+            text-decoration: none;
+        }
+
+        .official-link:hover {
+            color: #1552c7;
+            text-decoration: underline;
+        }
+
+        .footer-note {
+            margin-top: 20px;
+            color: #647b9a;
+            font-size: 14px;
+            margin: 20px;
+        }
+ 
+</style> 
+</head>
+<body>
+      <!-----------  sub-header----------->
+        <section class="header">
+        <nav class="navbar navbar-expand-lg bg-body-tertiary">
+            <a href="index.html" class="imggg"> <img src= "logo.jpeg" alt="Logo"></a>
+            <i class="fa fa-bars"  id="openMenu" onclick="showMenu()"></i>
+
+
+        <div class="nav-links" id="navlink">
+            <!-- <i class="fa fa-times"onclick="hidemenu()"></i> -->
+               <i class="fa fa-times" id="closeMenu" onclick="showMenu()"></i>
+
+
+            <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                <li class="nav-item"><a class="nav-link" href="department.html">Departments</a></li>
+                <li class="nav-item"><a class="nav-link" href="faculty.html">Faculty</a></li>
+                <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+                <li class="nav-item"><a class="nav-link" href="download.html">Downloads</a></li>
+                <li class="nav-item"><a class="nav-link" href="contact.html">Assessment</a></li>
+                <li class="nav-item"><a class="nav-link" href="contact.html"> Contact</a></li>
+                
+            </ul>
+            </div>
+                <!-- <i class="fa fa-bars"onclick="showmenu()"></i> -->
+
+        </nav>
+
+        <!-- <-------text box------> 
+
+        <div class="text-box">
+            <!-- <h6>>>>Welcome to</h6> -->
+            <h1>GEC Bidar</h1>
+            <p>A clear, student-friendly place to explore college information, academic departments,<br> campus updates and learning resources.</p>
+             <a href="about.html" class="hero-btn"> visit us to know more</a>
+        </div>
+    </section>
+<section style="height:  100%;">
+    <div class="dcontainer">
+    <div class="card-grid">
+
+            <!-- Syllabus Card -->
+            <div class="resource-card">
+                <div class="pdf-icon">PDF</div>
+
+                <div class="card-content">
+                    <span class="category">Syllabus</span>
+
+                    <h2>College / University Syllabus</h2>
+
+                    <p class="description">
+                        Add the official syllabus PDF link after verifying the document.
+                    </p>
+
+                    <a href="https://vtu.ac.in/b-e-scheme-syllabus/" class="official-link">
+                         Click here 
+                    </a>
+                </div>
+            </div>
+
+            <!-- Academic Calendar Card -->
+            <div class="resource-card">
+                <div class="pdf-icon">PDF</div>
+
+                <div class="card-content">
+                    <span class="category">Calendar</span>
+
+                    <h2>Academic Calendar</h2>
+
+                    <p class="description">
+                        Add the current academic calendar issued by the competent authority.
+                    </p>
+
+                    <a href="https://vtu.ac.in/academic-calendar/" class="official-link">
+                        Click here   
+                    </a>
+                </div>
+            </div>
+
+            <!-- Question Papers Card -->
+            <div class="resource-card">
+                <div class="pdf-icon">PDF</div>
+
+                <div class="card-content">
+                    <span class="category">Question Papers</span>
+
+                    <h2>Previous Question Papers</h2>
+
+                    <p class="description">
+                        Add verified question paper links for relevant semesters.
+                    </p>
+
+                    <a href="https://vtu.ac.in/model-question-paper-b-e-b-tech-b-arch/" class="official-link">
+                       Click here 
+                    </a>
+                </div>
+            </div>
+
+            <!-- Laboratory Manuals Card -->
+            <div class="resource-card">
+                <div class="pdf-icon">PDF</div>
+
+                <div class="card-content">
+                    <span class="category">Study Material</span>
+
+                    <h2>Laboratory Manuals</h2>
+
+                    <p class="description">
+                        Add department-approved laboratory manuals and resources.
+                    </p>
+
+                    <a href="#" class="official-link">
+                       Click here   
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    
+
+        <p class="footer-note">
+            Add direct links to official documents. This template does not host or verify college documents.
+        </p>
+
+    </div>
+
+
+
+ </section>
+
+    
+
+   
+        <!----------- footer ----------->
+    <div class="backtotop" > 
+        <a href="#top" ><p>Back to Top</p></a>
+    </div>
+    <hr>
+  <section class="footer"  >
+    <div class="footer-box1">
+        <div class="logo">
+            <div class="logo-box">GEC</div>
+            <div>
+                <h3>GEC BIDAR</h3>
+                <small>College Information Portal</small>
+            </div>
+        </div>
+
+        <p>
+            A student-friendly digital space for college <br>
+            information, academic resources and campus updates.
+        </p>
+    </div>
+
+      <!-- Explore Links -->
+    <div>
+        <h3>Explore</h3>
+        <a href="about.html">About the college</a>
+        <a href="department.html">Departments</a>
+        <a href="faculty.html">Faculty directory</a>
+        <a href="download.html">Downloads</a>
+    </div>
+
+    <!-- Quick Links -->
+    <div>
+        <h3>Quick links</h3>
+        <a href="https://share.google/eQmI9h1yoEZu0ssoI">DTE</a>
+        <a href="https://share.google/g2He9zDqDiRP9abDt">Vtu</a>
+        <a href="https://share.google/bIhOvFGkKXh4kQBIO">Nsp</a>
+        <a href="https://share.google/ZLaSQ0Esy3RUhiN07">ssp portal</a>
+        <a href="https://sbcollect.sbi.bank.in/sbicollect/icollecthome.htm ">SBI collect</a>
+    
+    </div>
+<div class="icon-section" style="width: 100%;   ">
+      <div class="icons" >
+            <i href="#" class="fa fa-facebook"></i>
+            <i href="#" class="fa fa-twitter"></i>
+            <i href="#" class="fa fa-instagram"></i>
+            <i href="#" class="fa fa-linkedin"></i>
+        </div>
+         <p>MADE by AP </p>
+</div>
+</section>
+<script>
+function showMenu() {
+    document.getElementById("navlink").classList.toggle("active");
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,31 @@
+    color: #c3d2e5;
+    text-decoration: none;
+    font-size: 14px;
+    margin-bottom: 16px;
+}
+
+.footer a:hover {
+    color: white;
+}
+
+@media(max-width: 600px) {
+    .footer {
+        grid-template-columns: 1fr;
+    }
+}
+/* .footer h4{
+    margin-bottom: 25px;
+    margin-top: 20px;
+    font-weight: 600;
+} */
+
+.icons .fa{
+    color: #f44336;
+    margin: 0 13px;
+    cursor: pointer;
+    padding: 18px 0;
+}
+
+.fa-heart-o{
+    color: #f44336;
+}

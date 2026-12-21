@@ -1,0 +1,683 @@
+     <!DOCTYPE html>
+<html lang="en">
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        @import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap");
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  width: 100%;
+  background-image: radial-gradient(
+      at 40% 20%,
+      rgb(27, 23, 64) 0px,
+      transparent 50%
+    ),
+   
+;  background-repeat: no-repeat;
+}
+
+main {
+  width: 800px;
+}
+
+main h1 {
+  text-align: center;
+  font-size: clamp(2rem, 4vw, 2.6rem);
+  color: #fff;
+  margin-bottom: 70px;
+}
+.slider{
+    animation: fadeinside  3s linear;
+
+   animation-timeline:var();
+    animation-range: entry 0 cover 50% ; 
+}
+                            /* <------------------- cardholder------------> */
+.slide-row {
+  display: flex;
+  width: 9000px;
+  transition: 0.5s;
+}
+                                                                  /* <------cards------> */
+.slide-col {
+  position: relative;
+  width: 800px;
+  height: 400px;
+}
+
+.hero {
+  position: absolute;
+  top: 0;
+  right: 0;
+  height: 100%;
+}
+
+.hero img {
+  height: 100%;
+  border-radius: 10px;
+  width: 320px;
+  object-fit: cover;
+  pointer-events: none;
+  user-select: none;
+}
+
+.content {
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 520px;
+  height: 270px;
+  color: #4d4352;
+  background: rgba(255, 255, 255, 0.7);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(4.5px);
+  -webkit-backdrop-filter: blur(4.5px);
+  border-radius: 10px;
+  padding: 45px;
+  z-index: 2;
+  user-select: none;
+}
+
+.content p {
+  font-size: 1.25rem;
+  font-weight: 400;
+  line-height: 1.3;
+}
+
+.content h2 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-top: 15px;
+  color: #4d4352;
+}
+
+.indicator {
+  display: flex;
+  justify-content: center;
+  margin-top: 4rem;
+}
+
+.indicator .btn {
+  display: inline-block;
+  height: 15px;
+  width: 15px;
+  margin: 4px;
+  border-radius: 15px;
+  background: #8d8787;
+  cursor: pointer;
+  transition: all 0.5s ease-in-out;
+}
+
+.btn.active {
+  width: 30px;
+}
+
+.slider {
+  width: 100%;
+  overflow: hidden;
+}
+
+.logo {
+  position: fixed;
+  right: -20px;
+  bottom: -30px;
+  z-index: 10;
+}
+
+.logo img {
+  width: 120px;
+}
+
+@media (max-width: 890px) {
+  .logo {
+  right: -10px;
+  bottom: -20px;
+}
+  
+ .logo img {
+  width: 80px;
+  }
+}
+
+@media (max-width: 850px) {
+  main {
+    width: 500px;
+  }
+
+  .slide-row {
+    width: 2000px;
+  }
+
+  .slide-col {
+    width: 500px;
+    height: 250px;
+  }
+
+  .hero img {
+    width: 200px;
+  }
+
+  .content {
+    width: 320px;
+    height: 200px;
+    padding: 20px;
+  }
+
+  .content p {
+    font-size: 0.9rem;
+  }
+
+  .content h2 {
+    font-size: 1.2rem;
+    margin-top: 20px;
+  }
+}
+
+@media (max-width: 550px) {
+  main {
+    width: 300px;
+  }
+
+  .slide-row {
+    width: 1200px;
+  }
+
+  .slide-col {
+    width: 500px;
+    height: 300px;
+  }
+
+  .hero {
+    top: 60%;
+    height: 100px;
+    z-index: 5;
+  }
+
+  .hero img {
+    width: 100px;
+  }
+
+  .content {
+    width: 300px;
+  }
+}
+
+/* Responsive Faculty Section */
+
+/* Tablet */
+@media (max-width: 850px) {
+    main {
+        width: 92%;
+        max-width: 800px;
+        margin: auto;
+    }
+
+    .slider {
+        width: 100%;
+        overflow: hidden;
+    }
+
+    .slide-row {
+        display: flex;
+        width: 100%;
+    }
+
+    .slide-col {
+        flex: 0 0 100%;
+        width: 100%;
+        min-width: 0;
+        box-sizing: border-box;
+    }
+
+    .content {
+        max-width: 65%;
+        box-sizing: border-box;
+    }
+
+    .hero img {
+        max-width: 100%;
+        height: auto;
+    }
+}
+
+/* Mobile */
+@media (max-width: 550px) {
+    main {
+        width: 92%;
+        padding: 0;
+    }
+
+    main h1 {
+        font-size: 23px;
+        text-align: center;
+    }
+
+    .slider {
+        width: 100%;
+        overflow: hidden;
+    }
+
+    .slide-row {
+        display: flex;
+        width: 100%;
+    }
+
+    .slide-col {
+        flex: 0 0 100%;
+        width: 100%;
+        min-width: 0;
+        height: 330px;
+        position: relative;
+        box-sizing: border-box;
+    }
+
+    .content {
+        width: 100%;
+        height: 100%;
+        padding: 25px 105px 20px 15px;
+        box-sizing: border-box;
+        overflow-wrap: anywhere;
+    }
+
+    .content h2 {
+        font-size: 19px;
+    }
+
+    .content p {
+        font-size: 12px;
+        line-height: 1.6;
+    }
+
+    .hero {
+        position: absolute;
+        right: 10px;
+        bottom: 20px;
+    }
+
+    .hero img {
+        width: 90px;
+        height: 120px;
+        object-fit: cover;
+    }
+
+    .indicator {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 6px;
+        margin: 15px 0;
+    }
+
+    .logo img {
+        max-width: 45px;
+    }
+
+    .btd {
+        text-align: center;
+    }
+}
+
+/* Small mobile */
+@media (max-width: 360px) {
+    .content {
+        padding-right: 90px;
+    }
+
+    .hero img {
+        width: 75px;
+        height: 105px;
+    }
+
+    .content h2 {
+        font-size: 17px;
+    }
+
+    .content p {
+        font-size: 11px;
+    }
+}
+    </style>
+    </head>
+    <body>
+     <section class="header">
+        <nav class="navbar navbar-expand-lg bg-body-tertiary">
+            <a href="index.html" class="imggg"> <img src= "logo.jpeg" alt="Logo"></a>
+            <i class="fa fa-bars"  id="openMenu" onclick="showMenu()"></i>
+
+
+        <div class="nav-links" id="navlink">
+            <!-- <i class="fa fa-times"onclick="hidemenu()"></i> -->
+               <i class="fa fa-times" id="closeMenu" onclick="showMenu()"></i>
+
+
+            <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                <li class="nav-item"><a class="nav-link" href="department.html">Departments</a></li>
+                <li class="nav-item"><a class="nav-link" href="faculty.html">Faculty</a></li>
+                <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+                <li class="nav-item"><a class="nav-link" href="download.html">Downloads</a></li>
+                <li class="nav-item"><a class="nav-link" href="contact.html">Assessment</a></li>
+                <li class="nav-item"><a class="nav-link" href="contact.html"> Contact</a></li>
+                
+            </ul>
+            </div>
+                <!-- <i class="fa fa-bars"onclick="showmenu()"></i> -->
+
+        </nav>
+
+        <!-- <-------text box------> 
+
+        <div class="text-box">
+            <!-- <h6>>>>Welcome to</h6> -->
+            <h1>GEC Bidar</h1>
+            <p>A clear, student-friendly place to explore college information, academic departments,<br> campus updates and learning resources.</p>
+             <a href="about.html" class="hero-btn"> visit us to know more</a>
+        </div>
+    </section>
+
+
+     
+    <main>
+        <h1> Computer Science & Engineering</h1>
+
+        <div class="slider"  >
+            <div class="slide-row" id="slide-row">
+              <div class="slide-col">
+                    <div class="content">
+                      <h2>RenukaDevi</h2>
+                      <p>HOD</p><br>
+                      <p> <b>Qualification:</b>B.E M.Tech(CS&E) <br> 
+                           <b>Experience:</b> 14 years. <br>
+                           <b>E-mail:</b>renukadevi@gmail.com <br>
+                           <b>Ph.no:</b>+91 809591596. <br>
+                             </p>
+                        
+                    </div>
+                    <div class="hero">
+                        <img src="renukadevi.jpg" alt="avatar">
+                    </div>
+                </div>
+                     <div class="slide-col">
+                    <div class="content">
+                       <h2> Swathi Patil</h2>
+                      <p>Assistant Prof.</p><br>
+                      <p> <b>Qualification:</b>B.E (CS&E),M.Tech. <br> 
+                           <b>Experience:</b> 4.5 years. <br>
+                           <b>E-mail:</b>swathicpatil@gmail.com <br>
+                           <b>Ph.no:</b>+91 9880803758. <br>
+                             </p>
+                    </div>
+                    <div class="hero">
+                        <img src="swatipatil.jpg" alt="avatar">
+                    </div>
+                </div>
+                 <div class="slide-col">
+                    <div class="content">
+                        <h2> Pooja Hebbale</h2>
+                      <p>Assistant Prof.</p><br>
+                      <p> <b>Qualification:</b>B.E (CS&E),M.Tech. <br> 
+                           <b>Experience:</b> 05 years. <br>
+                           <b>E-mail:</b>poojahebbale16@gmail.com <br>
+                           <b>Ph.no:</b>+91 8971880919. <br>
+                             </p>
+                    </div>
+                    <div class="hero">
+                        <img src="poojahebbale.jpg" alt="avatar">
+                    </div>
+                </div>
+                  <div class="slide-col">
+                    <div class="content">
+                       <h2> Ambika Muddale</h2>
+                      <p>Assistant Prof.</p><br>
+                      <p> <b>Qualification:</b>B.E ,M.Tech.(CS&E) <br> 
+                           <b>Experience:</b> 13 years. <br>
+                           <b>E-mail:</b>ambika.muddale04@gmail.com <br>
+                           <b>Ph.no:</b>+91 9964205958. <br>
+                             </p>
+                    </div>
+                    <div class="hero">
+                        <img src="ambika.jpg" alt="avatar">
+                    </div>
+                </div>
+                
+                <div class="slide-col">
+                    <div class="content">
+                         <h2> Jaya Dixit</h2>
+                      <p>Assistant Prof.</p><br>
+                      <p> <b>Qualification:</b>B.E ,M.Tech.(CS&E) <br> 
+                           <b>Experience:</b> 2.5 years. <br>
+                           <b>E-mail:</b>jayadixit99@gmail.com <br>
+                           <b>Ph.no:</b>+91 8310646537. <br>
+                             </p>
+                    </div>
+                    <div class="hero">
+                        <img src="jayadixit.jpg" alt="avatar">
+                    </div>
+                </div>
+    
+                <div class="slide-col">
+                    <div class="content">
+                        <h2> Mamta</h2>
+                      <p>Assistant Prof.</p><br>
+                      <p> <b>Qualification:</b>B.E ,M.Tech.(CS&E) <br> 
+                           <b>Experience:</b> 2.5 years. <br>
+                           <b>E-mail:</b>mamtagadgikar37@gmail.com <br>
+                           <b>Ph.no:</b>+91 8660082211. <br>
+                             </p>
+                    </div>
+                    <div class="hero">
+                        <img src="mamta.jpg" alt="avatar">
+                    </div>
+                </div>
+              
+               <div class="slide-col">
+                    <div class="content">
+                        <h2>Priyanka Patil</h2>
+                      <p>Assistant Prof.</p><br>
+                      <p> <b>Qualification:</b>B.E ,M.Tech.(CS&E) <br> 
+                           <b>Experience:</b> 1.5 years. <br>
+                           <b>E-mail:</b>priyankapriyapatil11@gmail.com <br>
+                           <b>Ph.no:</b>+91 9008900305. <br>
+                             </p>
+                    </div>
+                    <div class="hero">
+                        <img src="priyanka.jpg" alt="avatar">
+                    </div>
+                </div>
+
+                <div class="slide-col">
+                    <div class="content">
+                        <h2>Shakuntala</h2>
+                      <p>Assistant Prof.</p><br>
+                      <p> <b>Qualification:</b>B.E (CS&E) M.Tech. <br> 
+                           <b>Experience:</b> 1.5 years. <br>
+                           <b>E-mail:</b>shakuntalapraveen44@gmail.com <br>
+                           <b>Ph.no:</b>+91 8971618561. <br>
+                             </p>
+                    </div>
+                    <div class="hero">
+                        <img src="Shakuntala.jpg" alt="avatar">
+                    </div>
+                </div>
+<div class="slide-col">
+                    <div class="content">
+                        <h2>Shwetarani</h2>
+                      <p>Assistant Prof.</p><br>
+                      <p> <b>Qualification:</b>M.Tech.(CS&E) <br> 
+                           <b>Experience:</b> 2 years. <br>
+                           <b>E-mail:</b>shwetarichard4194@gmail.com <br>
+                           <b>Ph.no:</b>+91 8123092261. <br>
+                             </p>
+                    </div>
+                    <div class="hero">
+                        <img src="shwetarani.jpg" alt="avatar">
+                    </div>
+                </div>
+<div class="slide-col">
+                    <div class="content">
+                        <h2>Falak Jabeen</h2>
+                      <p>Assistant Prof.</p><br>
+                      <p> <b>Qualification:</b>M.Tech.(CS&E) <br> 
+                           <b>Experience:</b> 1.5 years. <br>
+                           <b>E-mail:</b>falakparifj@gmail.com <br>
+                           <b>Ph.no:</b>+91 8884624969. <br>
+                             </p>
+                    </div>
+                    <div class="hero">
+                        <img src="falak.jpg" alt="avatar">
+                    </div>
+                </div>
+<div class="slide-col">
+                    <div class="content">
+                        <h2>Kishore Kumar </h2>
+                      <p>Assistant Prof.</p><br>
+                      <p> <b>Qualification:</b>B.E.(CS&E),M.Tech. <br> 
+                           <b>Experience:</b> 5.5 years. <br>
+                           <b>E-mail:</b>kishoreatnoor90@gmail.com <br>
+                           <b>Ph.no:</b>+91 9591119064. <br>
+                             </p>
+                    </div>
+                    <div class="hero">
+                        <img src="kishorkumar.jpg" alt="avatar">
+                    </div>
+                </div>
+
+
+            </div>
+        </div>
+        
+        <div class="indicator">
+            <span class="btn active"></span>
+            <span class="btn"></span>
+            <span class="btn"></span>
+            <span class="btn"></span>
+            <span class="btn"></span>
+            <span class="btn"></span>
+            <span class="btn"></span>
+            <span class="btn"></span>
+            <span class="btn"></span>
+            <span class="btn"></span>
+            <span class="btn"></span>
+        </div>
+      
+      <a href="https://www.youtube.com/@ecemgokdogan/videos" target="_blank" class="logo"><img src="https://assets.codepen.io/9868786/youtube.webp" alt="HTML tutorial"></a>
+    </main>
+<br><br>
+
+    <div class="btd"  ><a href="faculty.html" class="bbtn"  >back to department</a></div>
+
+    <br><br>
+
+
+     
+        <!----------- footer ----------->
+    <div class="backtotop" > 
+        <a href="#top" ><p>Back to Top</p></a>
+    </div>
+    <hr>
+  <section class="footer"  >
+    <div class="footer-box1">
+        <div class="flogo">
+            <div class="flogo-box">GEC</div>
+            <div>
+                <h3>GEC BIDAR</h3>
+                <small>College Information Portal</small>
+            </div>
+        </div>
+
+        <p>
+            A student-friendly digital space for college <br>
+            information, academic resources and campus updates.
+        </p>
+    </div>
+
+      <!-- Explore Links -->
+    <div>
+        <h3>Explore</h3>
+        <a href="about.html">About the college</a>
+        <a href="department.html">Departments</a>
+        <a href="faculty.html">Faculty directory</a>
+        <a href="download.html">Downloads</a>
+    </div>
+
+    <!-- Quick Links -->
+    <div>
+        <h3>Quick links</h3>
+       <a href="https://share.google/eQmI9h1yoEZu0ssoI">DTE</a>
+        <a href="https://share.google/g2He9zDqDiRP9abDt">Vtu</a>
+        <a href="https://share.google/bIhOvFGkKXh4kQBIO">Nsp</a>
+        <a href="https://share.google/ZLaSQ0Esy3RUhiN07">ssp portal</a>
+        <a href="https://sbcollect.sbi.bank.in/sbicollect/icollecthome.htm ">SBI collect</a>
+    
+    </div>
+<div class="icon-section" style="width: 100%;  ">
+      <div class="icons" >
+            <i href="#" class="fa fa-facebook"></i>
+            <i href="#" class="fa fa-twitter"></i>
+            <i href="#" class="fa fa-instagram"></i>
+            <i href="#" class="fa fa-linkedin"></i>
+        </div>
+         <p>MADE by AP </p>
+</div>
+</section>
+
+
+    <script>
+    const btns = document.querySelectorAll(".btn");
+const slideRow = document.getElementById("slide-row");
+const main = document.querySelector("main");
+
+let currentIndex = 0;
+
+function updateSlide() {
+  const mainWidth = main.offsetWidth;
+  const translateValue = currentIndex * -mainWidth;
+  slideRow.style.transform = `translateX(${translateValue}px)`;
+
+  btns.forEach((btn, index) => {
+    btn.classList.toggle("active", index === currentIndex);
+  });
+}
+
+btns.forEach((btn, index) => {
+  btn.addEventListener("click", () => {
+    currentIndex = index;
+    updateSlide();
+  });
+});
+
+window.addEventListener("resize", () => {
+  updateSlide();
+});
+ </script>
+ <script>
+function showMenu() {
+    document.getElementById("navlink").classList.toggle("active");
+}
+</script>
+    
+</body>
+ 
+</html>
